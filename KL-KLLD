@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Profile</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+        }header {
+        background: rgba(0,0,0,0.6);
+        padding: 15px;
+        text-align: center;
+        position: sticky;
+        top: 0;
+    }
+
+    nav a {
+        color: #00f7ff;
+        margin: 0 15px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    nav a:hover {
+        color: #ff00ff;
+    }
+
+    section {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(255,255,255,0.1);
+        margin: 20px auto;
+        padding: 20px;
+        max-width: 500px;
+        border-radius: 15px;
+        box-shadow: 0 0 20px #00f7ff;
+    }
+
+    button {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 10px;
+        background: #ff00ff;
+        color: white;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #00f7ff;
+        color: black;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: rgba(0,0,0,0.6);
+    }
+
+    .hidden {
+        display: none;
+    }
+</style>
+
+</head>
+<body><header>
+    <h1>KL-恐龙乱斗</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#articles">Articles</a>
+        <a href="#about">About</a>
+    </nav>
+</header><section id="home">
+    <h2>Welcome Gamer!</h2>
+    <div class="card">
+        <p>Username: KL player</p>
+        <p>Game website: KL-恐龙乱斗</p>
+        <p>Rank: Pro Player 🔥</p>
+        <button onclick="showMessage()">Click Me</button>
+    <p id="message" class="hidden">
+🎉 Follow the official account of the game! 
+<a href="https://mp.weixin.qq.com/s?__biz=MzYyMzk2NjQzOA==&mid=2247483730&idx=1&sn=22c959d48433ee3653aaac62d8a5b0d3&chksm=f1e7c5a69a1960e520edd2001fb421920e53c703ae21177c7ebec9ffa4c62b6ca91abaeff1ec&sessionid=1772292256&scene=126&clicktime=1772292585&enterid=1772292585&subscene=10000&ascene=3&fasttmpl_type=0&fasttmpl_fullversion=8149424-en_US-zip&fasttmpl_flag=0&realreporttime=1772292585239&devicetype=android-35&version=28004252&nettype=WIFI&lang=en&session_us=gh_83b982e519ca&exportkey=n_ChQIAhIQwcPRbqKAf4LaGy0Ns21cNhLuAQIE97dBBAEAAAAAAP6PLJZPxXkAAAAOpnltbLcz9gKNyK89dVj02608%2FyQdFB%2Bqria%2B1HqGXNAIEMN4b8in%2B72jPC5BKe7Qp9ewkORt15o%2BJ%2Fh6qFoNQ5MUX9qXLJLFDtuIG2Wh46bd5XiVVkU06SixfnWtJP7EKBqDOLldnH9pekn4kAufay%2BOxHzJktx3LKHpz6FzSgXllzhO7sfYyuMMhJbp4VcWCQ2%2FDvy5y9SFa0E352jqDMA7fEvogqY%2FrJ8n%2FGbxVki9JWAbueKTeLP6nWgVH2V6ta0lEtchR%2FgXlGDK6uMgLotY2dl59cY%3D&pass_ticket=4MlgotpEgxUudQc06ZNXb%2B0Yz%2F6tWDf3SPxPyQm2OrMm70E%2F5Ljlk9EH7Y0AuzoP&wx_header=3" target="_blank">
+Click here to visit
+</a>
+</p>
+    </div>
+</section><section id="articles">
+    <h2>Gaming Articles</h2>
+    <div class="card">
+        <h3>KL-恐龙乱斗's official account</h3>
+        <p>Search KL-恐龙乱斗 in WeChat and follow the official account!</p>
+    </div>
+    <div class="card">
+        <h3>KL-恐龙乱斗</h3>
+        <p>KL-恐龙乱斗 started since 2022, until now, we have created many characters and skins, hope to see you joining KL-恐龙乱斗!</p>
+    </div>
+</section><section id="about">
+    <h2>About Us</h2>
+    <div class="card">
+        <p>Hello! Welcome to KL-恐龙乱斗! I'm Mr Hong, nice to meet you!</p>
+        <p>This is KL-恐龙乱斗, a 2v2 game!</p>
+    </div>
+</section><footer>
+    <p>© 2026 KL-恐龙乱斗</p>
+</footer><script>
+    function showMessage() {
+        const msg = document.getElementById("message");
+        msg.classList.toggle("hidden");
+    }
+</script></body>
+</html>
